@@ -1,386 +1,386 @@
 [[libLLVM]]
 arch = "aarch64"
-git-tree-sha1 = "2df78b246d7bcfed9922d6659f419272c60203d0"
-llvm_version = "23"
+git-tree-sha1 = "ea11c13e9c47262de566dda4830dbc477e613e85"
+llvm_version = "20"
 os = "macos"
 
     [[libLLVM.download]]
-    sha256 = "494e7244e15850dd0919392fb274d0b492bfd2e9edf17d2c3839291bfed69498"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.aarch64-apple-darwin-llvm_version+23.tar.gz"
+    sha256 = "ed50124adb22e35046d6255475162437c6882a718d33e70dce561d4dd395a0b5"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.aarch64-apple-darwin-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d08911f03cba951cae7c4d7e4ac9fb245da76c51"
+git-tree-sha1 = "de2b09810cf217c4c2cb426a6efd15144db42100"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "e8d0795e24de6db21dc1836e3c5f6ac0bbe082bdf60fb49bab0b2f57e814a3e0"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "3df719c89d262b127555b5f270eca79b3440c511819bb9d84346e9419cdb23ac"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.aarch64-linux-gnu-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "908fd8f20187f5a54c6b61836b5ebabda15e4877"
+git-tree-sha1 = "870c55ba2b5b86bc9d723309d931a7493c5412db"
 libc = "musl"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "5735447d4b22c229c28f801e3939579347ec2e9bbce1e1dfcf5f6fbe6ad44385"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.tar.gz"
+    sha256 = "1fc962346e99bad198910929c1a46606c13affaafd34f1d6133e54a4d08a0e52"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.aarch64-linux-musl-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "aarch64"
-git-tree-sha1 = "84b2d4d281f51f31d9c045740a642185a54bbd42"
-llvm_version = "23"
+git-tree-sha1 = "cadc6d0861d64dc092b7742aab0e49067ea1cc5d"
+llvm_version = "20"
 os = "freebsd"
 
     [[libLLVM.download]]
-    sha256 = "0725dbe5f3a1ff8badc1552e6003221edcd16fe8c77903824f71f65c999c6317"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.tar.gz"
+    sha256 = "17b44f53ef4e7da0566b153e035174139d79a21c647990946237bda6365f1dab"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.aarch64-unknown-freebsd-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b384f6aa1cac60e6f282c3f86eac41c9e87dfe95"
+git-tree-sha1 = "96a0087595471a31e7a8091de2543b1125ad0df5"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "730d716bdefa7b2d47b9a6e5e5684ca06f695602ab445cd87cd49296562b9cd7"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "07f60936fc58524a4ba16750ef684dc486c694f5f34885d31a504e3b6aa20f10"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.armv6l-linux-gnueabihf-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "20f271401aed550f68493efda1ef391cf29657c6"
+git-tree-sha1 = "95dcb8ec95c44d78d3d50d042203a8d393f72c78"
 libc = "musl"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "802d6936f52516a9b22be044918d4c46072f78a9cf67a8f7b1561a141b6a790a"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "7e82dc687b27911cebdbac243478566ba69a8cc24c300e9d1ba60e3a232f6134"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.armv6l-linux-musleabihf-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ec5b15447b2711aaa21e4ac6603296d8eacc90d6"
+git-tree-sha1 = "e6e44fb7e068677836b26dae4e9ccd054f0a4a40"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "5a35989fed9f25901835ac45354a614b646006d9422adad63b7297226e9e3c9f"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "73a1287e3e0c71d0683025a19bd446c16d52173e82278466e38cfb15566e41e5"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.armv7l-linux-gnueabihf-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "790bdd00460ac332aa9c41f0a9250330860c7e0b"
+git-tree-sha1 = "8402879cd879a21d8cd588db517bdd1e3affde23"
 libc = "musl"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "2b164b78ae0f5d1d45a78a5b06c35a8aff1a0d882ab8ff370e02639ba735b954"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "6530edd3372144804a5ee9b25c2e94f82e0d7708e0185913fbbd03c189811025"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.armv7l-linux-musleabihf-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "02d57a97d80ca9399be0222a12d591fbb1d831d5"
+git-tree-sha1 = "5d17165aefcd5c11997f27b6568194439555df86"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "510e106f424f73ef683184300fd86a7ca573e9adcd18696cebd44af6bb877d34"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "129a30785dd07f413fe23f3cb0825e116a28e0ba5358a379ce3e91e55d7a7456"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.i686-linux-gnu-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "70c56a02307e4b09c245ad11f238d3911fe947c9"
-llvm_version = "23"
+git-tree-sha1 = "64913d5fb6d383a72c952d99d6e34194396711f3"
+llvm_version = "20"
 os = "windows"
 
     [[libLLVM.download]]
-    sha256 = "5e8f38183c8bf9591bdbc01218e9c15102e4bbad4b5f82838d014e640cf9275c"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.tar.gz"
+    sha256 = "452fea9570bc4a185b92f5259f4f3267076b85716e03575909503ff6b02177b2"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.i686-w64-mingw32-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "afb2a2823cd90e889c70372e33bc2a47b819a037"
+git-tree-sha1 = "e07dc5b6b1471943b20856401d3da7711611c537"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "8b6cd7873013dd1b84037c939d8ae298e013d8d70db333979cea9602e6d5d95d"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "0801d118bb64e5b0406d091eee7b1d80835c1dd2f43f1fa8bfdd03c6beb510f0"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.powerpc64le-linux-gnu-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "80751d430aeb68927ccd50c8426cb45e131164fc"
+git-tree-sha1 = "706c9d2dc1c1cfaba61350dc982814eac5346bbd"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "86f7d73c968480190ad9245b6e1c0251925054e6be4adc9e40dad82323e41db7"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "eaf8a000624d8c0ac26dca22bb8c028fed59d665766c421fc817d5b8e42b5cf0"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.riscv64-linux-gnu-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
-git-tree-sha1 = "6e2b354519859ecc26cdfe3609761a69e1aa873d"
-llvm_version = "23"
+git-tree-sha1 = "23425e51033775f9bcfa6f38afe82992c352d66e"
+llvm_version = "20"
 os = "macos"
 
     [[libLLVM.download]]
-    sha256 = "8112d7c213a69886566ba9a5b54a83e64169a8718212edaf2cdc59a248cbb7c1"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-apple-darwin-llvm_version+23.tar.gz"
+    sha256 = "9239ea39c7b9b95975e5a50128eb40121a74fdf24405a3f1057bb96308323a28"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-apple-darwin-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "009e61b39c1eb51156777bd54247bbded56314df"
+git-tree-sha1 = "fd091f89a0356b5a699d44a760eccaa4d39f320e"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "19cc1ca6f3f75319d7e2ee7702e5bef4f10b1d57c85345fb6439f2d5bd2bafe1"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "d5b67ebe22b9a9ff47960e0e598f2b33c37f17b57fd45f7cb2c149f8adbbf818"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-linux-gnu-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "009e61b39c1eb51156777bd54247bbded56314df"
+git-tree-sha1 = "fd091f89a0356b5a699d44a760eccaa4d39f320e"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 sanitize = "memory"
 
     [[libLLVM.download]]
-    sha256 = "19cc1ca6f3f75319d7e2ee7702e5bef4f10b1d57c85345fb6439f2d5bd2bafe1"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.tar.gz"
+    sha256 = "d5b67ebe22b9a9ff47960e0e598f2b33c37f17b57fd45f7cb2c149f8adbbf818"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b1d6f7de84406f16ed864bf79e7d505361c3a4d0"
+git-tree-sha1 = "2c8844955f8577b310ad9672356548741ca00e9b"
 libc = "musl"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "e6e15706482afc9f968f3dc2491e99a2c30b17ec1751bf73246079caf0f428a1"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.tar.gz"
+    sha256 = "66eeb0d05837c0353154d2ec66321ba1bd5529f1be1749592dc10d180a3a0b6a"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-linux-musl-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
-git-tree-sha1 = "9d083c899a4f1649c1b6dd21a2eb740d53578580"
-llvm_version = "23"
+git-tree-sha1 = "fe1030e8f718a4b304f94af09d1b47952c24432e"
+llvm_version = "20"
 os = "freebsd"
 
     [[libLLVM.download]]
-    sha256 = "d5f847a467539088d5fada8f55e35c2a9590263a4d33288afd46459927fb12c8"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.tar.gz"
+    sha256 = "2ddf6d2f505999cc060dcbd267ca37aae5ea97102c5308001a456f52c564613e"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-unknown-freebsd-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6c9c37fa241c518133bd133dc914b949e79f1c4b"
-llvm_version = "23"
+git-tree-sha1 = "864010869e0a5e6af679e17a047f00d594f733a9"
+llvm_version = "20"
 os = "windows"
 
     [[libLLVM.download]]
-    sha256 = "1d38c0edc57e5813b07da6e1d7f67feb54202ecce3a7be906216b9c4c83dd344"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.tar.gz"
+    sha256 = "0384b5666f2fd497806e9768f3a23842b62ddac848c27f8c5d60799ebf5c4e66"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-w64-mingw32-cxx11-llvm_version+20.tar.gz"
 [[libLLVM]]
 arch = "aarch64"
-git-tree-sha1 = "3c216a0ad1bca91134f333ec155930025c2f066b"
-llvm_version = "23.asserts"
+git-tree-sha1 = "a896b0811738f7c944ed35c825437665735e6b28"
+llvm_version = "20.asserts"
 os = "macos"
 
     [[libLLVM.download]]
-    sha256 = "e96f7f657a754f47786801d06baa084ce333bef7fc90c060f5ed7d093b6f1392"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.aarch64-apple-darwin-llvm_version+23.asserts.tar.gz"
+    sha256 = "7a761625d91180ae15e478892ec469580796af4d5898d1f01822060f70f87644"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.aarch64-apple-darwin-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c9c9d1914f085eedfef2c330c9e711f7abe66795"
+git-tree-sha1 = "772c20679a1a07abbf20a972e009552f3de5d1e6"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "b93b2cb8c10d4f48fc7785ff91ca9533c18d80dd20fb6d791ac2eefc72e8dbe3"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "91cd4027e482d89c1f514714650eaf25c9ba50ad298ff63689b90070cea62874"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.aarch64-linux-gnu-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3004f3ea3af42bc55d33449674f46a907713e3f5"
+git-tree-sha1 = "1f42990bc2504356fac8a9e31e424694c438356f"
 libc = "musl"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "05543f3e3c1fa36b3416e24c05540ea27e0a587869612821e95fcb4c56e78419"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "d2ac14932345212804fe6480226ad6128466a614bb1a0700ac59f0ce698bf0fa"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.aarch64-linux-musl-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "aarch64"
-git-tree-sha1 = "04e26ce3b4980a62641733c0b248f37f483d2dba"
-llvm_version = "23.asserts"
+git-tree-sha1 = "749106ac85739a615f882336ccf11fed8d1933c8"
+llvm_version = "20.asserts"
 os = "freebsd"
 
     [[libLLVM.download]]
-    sha256 = "bbdf69c8fdbe0dbc4d42160cc98a53a4eb2bbd344d557bf2083a657df3600526"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
+    sha256 = "9aba3810ed1c0dfd7105396a8d3eec37f67ee2619d8497eeec9b005a1b6a4e19"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.aarch64-unknown-freebsd-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ceb72b7ea6c18c9249a012c2d5ca3daa10cb9b86"
+git-tree-sha1 = "34fbc01bf04b07d37c619d0ff3f3a79cd311c9ea"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "54427a92ed7c07b6a748af99bee1493e3add78a0e125ed922698670eae3a3a2c"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "7ba1f5eb886e70ddebc4337dcf1d5d7c565b26f01da8dbd2aeb9252117204225"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.armv6l-linux-gnueabihf-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2b2a8410872944c6209afe126aa5441da2e7c2aa"
+git-tree-sha1 = "03ff5abc211630a1e6d4a597b88f033bcd3983fe"
 libc = "musl"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "6f5eceb6f09405b9852094af698e21d920ee693f0711e32ae946e9edaa539e57"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "18cb9c9bb1eb397feb8c71038dd06cf4a8ecfa2e085a1b8bfeac861b240355c0"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.armv6l-linux-musleabihf-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c0070ef19a8a828d7037fae074d77981e0b2ec17"
+git-tree-sha1 = "fca47b121df11ab7b547bce1784d416c60d8f47d"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "f898933841b85daf1b6f6ba6e602eccd4160fee15425dc166974c2c82ebe8cb0"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "704002ccfa25263b1aea79be56c3d6a6c90f550085570b8808a7642ee02fe7e7"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.armv7l-linux-gnueabihf-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1232c7151cb8965212755e2ed2a728140df00d4c"
+git-tree-sha1 = "7a10e2de4d0cd4ecdfed87a11ae1148694956420"
 libc = "musl"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "4b09ed0aafbdbdc2cfc50a7e916e61eaead7989b3757e1522b26efa9490d33a0"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "be7ffbbeab9725b83b0b0e09d15312373e75583f1b618ea82364bbc836e82abf"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.armv7l-linux-musleabihf-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "397b142e4053bf6f78a4f273b2ea71bd18299ad1"
+git-tree-sha1 = "98814dd54aca77d106c480eb16adf0cccee198ff"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "f14eeee4f2e39767169bd29b6d42a66c91aee8f85bc47bd0d76f11860a1d58df"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "a906fe5c45e0f3969e58d5990a6ba563c5f0c355299f41fd8c1b48d019195869"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.i686-linux-gnu-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3122283d63cdab4645b918213f564ffd7a29bd49"
-llvm_version = "23.asserts"
+git-tree-sha1 = "dafb965707c414ee6a4300f90690a00b3a71120f"
+llvm_version = "20.asserts"
 os = "windows"
 
     [[libLLVM.download]]
-    sha256 = "758a43d47d1caa445b119275aa5c031bc37f5941422f3696333ce7647a569be2"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "f179e184e85b7985b0b9a3684dc38b0a2a11b7d6ff7b6787ad4300a4545976dc"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.i686-w64-mingw32-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0d8ad525e182cf9a32b3d16b1c656b497611b296"
+git-tree-sha1 = "4df100ca4ba8e44855f48dc75b9a3877fe573068"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "00965a7292d833169c65d76f778e54a8aa414d4fcafc48868ff3b83b6a89dd59"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "bb8ef6c26228d1901a2d68e5dce51cbbad5dbc98437e5cc7cb8a8afaf96a434e"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.powerpc64le-linux-gnu-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d1e1b6af1a53ed5d478ab010243acae31ada2066"
+git-tree-sha1 = "314ba5db5b34a57d2cbc613b72d5eff8ce5f4291"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "7ddc8b23b87369756639b116d069e6a0150b5435a98bf5aceb9aeeb4d102530b"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "a3141cd4a9311d1ed27d21c625adbb1df971fc90a69cd1c578d128d7b9da91b1"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.riscv64-linux-gnu-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
-git-tree-sha1 = "044d6b332b50e04bd680e8bd80c6402c02e8f30d"
-llvm_version = "23.asserts"
+git-tree-sha1 = "4dad419eedf5983f0299b19173fbac552508e518"
+llvm_version = "20.asserts"
 os = "macos"
 
     [[libLLVM.download]]
-    sha256 = "1a1397d32ced10397e41e969f6f9ed061c67520ea2f2c36b0d1fcfc0af911d61"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-apple-darwin-llvm_version+23.asserts.tar.gz"
+    sha256 = "519c357179c3728deb8af1b90bd86c1654966cce6f34fd012187762937db9fe4"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-apple-darwin-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5f20746acabee3cb004f7bf69ceb7eead927435d"
+git-tree-sha1 = "88650e7d11b7caabbdf2f0a633d5dcc2cd93c5ba"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "e5fb3c716f116c5da938be9d0ab561e93365fe0a0cd93355aefaee911c997247"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "d1fe10234ac99eb53c3e899628809cd73ea69473450bf339c807dc468c1c7f3d"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-linux-gnu-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5f20746acabee3cb004f7bf69ceb7eead927435d"
+git-tree-sha1 = "88650e7d11b7caabbdf2f0a633d5dcc2cd93c5ba"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 sanitize = "memory"
 
     [[libLLVM.download]]
-    sha256 = "e5fb3c716f116c5da938be9d0ab561e93365fe0a0cd93355aefaee911c997247"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.asserts.tar.gz"
+    sha256 = "d1fe10234ac99eb53c3e899628809cd73ea69473450bf339c807dc468c1c7f3d"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4d92d8a1daa12a656f7223db0899859e56261632"
+git-tree-sha1 = "2fc1ad5ba7a4aff079d0061971f792715b0bca91"
 libc = "musl"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[libLLVM.download]]
-    sha256 = "0c832f2cd6ffa5ee9cadf64de7b46f5fe7c9a4343faffef236026bbb9a40b642"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "121068fd31933a2e3893044dcc86b6f93b33c58a0776da5da61ecc518aa13a94"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-linux-musl-cxx11-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
-git-tree-sha1 = "96085d23a238ead2f2f180dbec9180b9aa1c2126"
-llvm_version = "23.asserts"
+git-tree-sha1 = "cb78a00069371f319bb44933b7e38c207a57ba9f"
+llvm_version = "20.asserts"
 os = "freebsd"
 
     [[libLLVM.download]]
-    sha256 = "8f7904e1ddaed298f57d44beffd3befbc2e9b546d54c81ec6d1e8f4571776a47"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
+    sha256 = "3603559932cc986416b7aca2bac597c43b3eba3637e20594ef1b753cec9c8199"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-unknown-freebsd-llvm_version+20.asserts.tar.gz"
 [[libLLVM]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e3947204678ceab39d7838cccf1353f124c25423"
-llvm_version = "23.asserts"
+git-tree-sha1 = "2a87d392b98fd1fedb34844e4f624852ac0c8373"
+llvm_version = "20.asserts"
 os = "windows"
 
     [[libLLVM.download]]
-    sha256 = "ecb0d2a733ba0f74c055bee7574d6825a8e8f59921b254a347a9c2845cbd5629"
-    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v23.1.4+2/libLLVM.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "51c077f99a418856e212d27a6d11114923a9103f8caf2107217060e4688dfcc2"
+    url = "https://github.com/JuliaBinaryWrappers/libLLVM_jll.jl/releases/download/libLLVM-v20.1.8+3/libLLVM.v20.1.8.x86_64-w64-mingw32-cxx11-llvm_version+20.asserts.tar.gz"
